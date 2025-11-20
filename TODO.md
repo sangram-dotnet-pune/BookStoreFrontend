@@ -1,0 +1,2 @@
+- Add login button to Home.jsx next to register and dashboard buttons.
+- Verify that dashboard is protected and only shows booklist when logged in.
